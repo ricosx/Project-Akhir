@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Akhir</title>
+    <link href="https://fonts.cdnfonts.com/css/minecraft-4" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            margin: 0px;
+            background-image: url('https://www.transparenttextures.com/patterns/60-lines.png');
+        }
+        nav {
+            text-align: center;
+            background-color: #afbedb;
+            padding: 20px;
+            color: #101e2c;
+            font-size: 50px;
+            font-family: "Minecraft",sans-serif;
+            font-weight: 700;
+            text-shadow: 2px 2px 1px #6684af;
+        }
+        footer {
+            background-color: #6684af;
+            padding: 10px;
+            text-align: center;
+            font-family: "Minecraft",sans-serif;
+            color: #e1ca82;
+        }
+        .photoprofile {
+            display: flex;
+            position: relative;
+            justify-content: center;
+            margin-top: 50px;
+        }
+        .pfp {
+            width: 225px;
+            height: 225px;
+            border: #c4a177 solid 3px;
+            border-radius: 50%;
+            box-shadow: 3px 3px 1px #0b2e38;
+            transition: all 0.2s ease-in-out; 
+            cursor: pointer;
+            overflow: hidden;
+        }
+        .pfp:hover {
+        transform: scale(1.05) translateY(-10px);
+        box-shadow: 2px 3px 0px #0b2e38; 
+        background-color: #e2e5ff;
+        }
+        .idk {
+            text-align: center;
+            font-family: "Pixelify Sans",sans-serif;
+            font-size: 35px;
+            color: #212e3f;
+            text-shadow: 2px 2px 1px #6684af;
+        }
+        .desc {
+            font-family: "Jersey 10",sans-serif;
+            padding: 10px;
+            text-align: center;
+            font-weight: 400;
+            font-size: 25px;
+            color: #212e3f;
+            text-shadow: 2px 2px 1px #527a9a;
+        }
+        #media h2 {
+            text-align: center;
+            font-family: "Minecraft",sans-serif;
+            font-size: 35px;
+            color: #212e3f;
+            text-shadow: 2px 2px 1px #6684af;
+        }
+        .item-cont {
+            display: flex;
+            justify-content: center;
+            gap: 13px;  
+            padding: 20px;
+        }
+
+        .item {
+            background-color: #d7daf3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;    
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            border: #212e3f 2px solid;
+            border-radius: 20px;    
+            font-family: "Minecraft", sans-serif;
+            width: 200px;
+            box-shadow: 4px 4px 0px #6684af;
+            transition: all 0.2s ease-in-out; 
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .item h2 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .item p {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        .item:hover {
+        transform: scale(1.05) translateY(-10px);
+        box-shadow: 0px 14px 0px #6684af; 
+        background-color: #e2e5ff;
+        }
+        a {
+            display: inline-block;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        a:hover {
+            transform: translateY(-5px);
+            text-shadow: 2px 3px 0px #527a9a; 
+        }
+        .item-c {
+            display: flex;
+            justify-content: center;
+            gap: 13px;  
+            padding: 20px;
+        }
+
+        .itemx {
+            background-color: #d7daf3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;    
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            border: #212e3f 2px solid;
+            border-radius: 20px;    
+            font-family: "Minecraft", sans-serif;
+            width: 200px;
+            box-shadow: 4px 4px 0px #6684af;
+            transition: all 0.2s ease-in-out; 
+            cursor: pointer;
+            overflow: hidden;
+            max-width: 150px;
+            max-height: 150px;
+        }
+
+        .itemx h2 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .itemx:hover {
+        transform: scale(1.05) translateY(-10px);
+        box-shadow: 0px 14px 0px #6684af; 
+        background-color: #e2e5ff;
+        }
+        a {
+            display: inline-block;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        #todo {
+            max-width: 400px;
+            margin: 50px auto;
+            padding:20px ;
+            box-shadow: 3px 2px 0px #6684af; 
+            background-color: #e2e5ff;
+            border: #212e3f 2px solid;
+            border-radius: 12px;
+        }
+        .group-inp {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        #todoInp {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid white;
+            border-radius: 6px;
+            outline: none;
+            font-family: 'Jersey 10',sans-serif;
+            font-size: 20px;
+            text-shadow: 1px 1px 2px #e1ca83;
+        }
+        #todoInp:focus {
+            border-color: #6684af;
+        }
+        #tambah {
+            padding: 10px 15px;
+            background-color: #6684af;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-family: 'Jersey 10',sans-serif;
+            font-size: 20px;
+            text-shadow: 1px 1px 2px #527a9a;
+        }
+
+        #tambah:hover {
+            background-color: #212e3f;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: white;
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 6px;
+            font-family: 'Jersey 10',sans-serif;
+            font-size: 20px;
+            text-shadow: 1px 1px 2px #e1ca83;
+        }
+        .hapus {
+            background-color: #c3a279;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Jersey 10',sans-serif;
+            font-size: 15px;
+        }
+
+        .hapus:hover {
+            background-color: #916854;
+        }
+        #lurus {
+            position: fixed;
+            top: 25px;
+            left: 20px;
+            z-index: 1000;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        #lurus span {
+            display: block;
+            width: 30px;
+            height: 4px;
+            background-color: #101e2c;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Sidebar */
+        #samping {
+            position: fixed;
+            top: 0;
+            left: -250px;
+            width: 250px;
+            height: 100%;
+            background-color: #afbedb;
+            z-index: 999;
+            transition: 0.3s;
+            padding-top: 80px;
+            box-shadow: 2px 0px 10px rgba(0,0,0,0.2);
+            font-family: "Minecraft", sans-serif;
+        }
+
+        #samping.active {
+            left: 0;
+        }
+
+        #samping a {
+            padding: 15px 25px;
+            display: block;
+            font-size: 20px;
+            color: #212e3f;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        #samping a:hover {
+            background-color: #e2e5ff;
+            padding-left: 35px;
+        }
+
+        .sampingx {
+            padding: 20px 25px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #101e2c;
+            border-bottom: 2px solid #101e2c;
+        }
+
+        /* Overlay Gelap */
+        #overlay {
+            position: fixed;
+            display: none;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 998;
+        }
+
+        #overlay.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="lurus" onclick="toggleSamping()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div id="samping">
+        <div class="sampingx">MENU</div>
+        <a href="#about" onclick="toggleSamping()">👾 About</a>
+        <a href="#media" onclick="toggleSamping()">📱 Social Media</a>
+        <a href="#todo" onclick="toggleSamping()">📝 To-Do List</a>
+    </div>
+
+    <div id="overlay" onclick="toggleSidebar()"></div>
+    <nav>RICOSX</nav>
+    <div class="home">
+            <div class="photoprofile">
+        <img src="photo.jpg" alt="pfp" class="pfp">
+    </div>
+    <section id="about">
+        </div>
+        <h2 class="idk">Ini Portofolioku!</h2>
+        <p class="desc">Halo! Namaku Alaric Maherza Arif dari kabupaten <a href="https://maps.app.goo.gl/E2W3ErGuuFkzCu7N7" target="_blank">Pekalongan!</a></p>
+        <div class="item-cont">
+            <div class="item">
+                <h2>👾Main Game</h2>
+                <p>Aku sangat suka main game karena asik!</p>
+            </div>
+            <div class="item">
+                <h2>🎥Video Editing</h2>
+                <p>Aku sangat suka edit video karena menarik!</p>
+            </div>
+            <div class="item">
+                <h2>💻Coding</h2>
+                <p>Aku sangat suka coding karena melatih logika.</p>
+            </div>
+        </div>
+    </section>
+    <section id="media">
+        <h2>Social Media!</h2>
+        <div class="item-c">
+            <div class="itemx">
+                <a href="https://tiktok.com/@floreryuu.dc" target="_blank"><img src="tiktoklogo.png" alt="tiktok" style="max-width: 150px;"></a>
+            </div>
+            <div class="itemx">
+                <a href="https://github.com/ricosx" target="_blank"><img src="GitHub_Invertocat_Black.png" alt="github" style="max-width: 150px;"></a>
+            </div>
+            <div class="itemx">
+                <a href="https://t.me/fl0reryuu" target="_blank"><img src="tele.png" alt="tele"style="max-width: 150px;"></a>
+            </div>
+        </div>
+    </section>
+    <section id="todo">
+        <h2 style="
+            text-align: center;
+            font-family: 'Minecraft',sans-serif;
+            font-size: 35px;
+            color: #212e3f;
+            text-shadow: 2px 2px 1px #6684af;
+            margin-top: 0px;">To-Do List!</h2>
+        <div class="todo-cont">
+            <div class="group-inp">
+                <input type="text" id="todoInp" placeholder="Masukan Tugas...">
+                <button id="tambah">Tambah!</button>
+            </div>
+            <ul id="todoList">
+                </ul>
+        </div>
+    </section>
+    <footer>COPYRIGHT 2026  RICOSX.</footer>
+    <script>
+const input = document.getElementById('todoInp');
+const tombolTambah = document.getElementById('tambah');
+const listKontainer = document.getElementById('todoList');
+
+// todo-list
+function tambahTugas() {
+    const isiTugas = input.value.trim();
+    if (isiTugas === "") {
+        alert("ITU MASIH KOSONG WOI!");
+        return;
+    }
+
+    const li = document.createElement('li');
+    li.innerHTML = `
+        <span>${isiTugas}</span>
+        <button class="hapus">Hapus</button>`;
+        
+    li.querySelector('.hapus').addEventListener('click', function() {
+        li.remove();
+    });
+
+    listKontainer.appendChild(li);
+    input.value = "";
+    input.focus();
+}
+tombolTambah.addEventListener('click', tambahTugas);
+input.addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        tambahTugas();
+    }
+});
+function toggleSamping() {
+    const samping = document.getElementById('samping');
+    const overlay = document.getElementById('overlay');
+    
+    // Toggle class "active"
+    samping.classList.toggle('active');
+    overlay.classList.toggle('active');
+}
+    </script>
+</body>
+</html>
